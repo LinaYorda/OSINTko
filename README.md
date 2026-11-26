@@ -3,6 +3,11 @@
 ![OSINTk.o](vm-osintko.png)
 
 ![Build debos images](https://github.com/LinaYorda/OSINTko/actions/workflows/build-debos.yml/badge.svg)
+![GitHub stars](https://img.shields.io/github/stars/LinaYorda/OSINTko)
+![GitHub forks](https://img.shields.io/github/forks/LinaYorda/OSINTko)
+![Kali Linux](https://img.shields.io/badge/Kali-Linux-557C94?logo=kalilinux&logoColor=white)
+![Shell](https://img.shields.io/badge/Shell-121011?logo=gnu-bash&logoColor=white)
+![debos](https://img.shields.io/badge/debos-YAML_recipes-blue)
 
 # The Project
 
